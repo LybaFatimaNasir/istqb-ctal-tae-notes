@@ -4,12 +4,28 @@
 
 | Current Streak | Status | Target Exam |
 | :---: | :---: | :---: |
-| 🔥 **Day 18** | 🟢 Active | ISTQB CTAL-TAE |
+| 🔥 **Day 19** | 🟢 Active | ISTQB CTAL-TAE |
 
 ---
 
 ## 📖 Daily Study History
 
+
+### Day 19 — 2026-12-09: Realistic Goals & The Pesticide Paradox
+- **Priority:** 🟢 Priority 3 (Foundational)
+- **Syllabus Chapter:** Chapter 1: Intro & Objectives
+- **Deep-Dive Notes:** [Realistic Goals & The Pesticide Paradox](docs/priority-3-foundational/09-chapter1-intro-and-objectives.md)
+- **Daily Key Takeaway:**
+  > Test automation is designed for fast, repeatable regression feedback. It does not replace manual exploratory testing. Over time, repeating the exact same tests catches fewer new bugs (Pesticide Paradox).
+- **❓ Exam Question of the Day:**
+  > *Does automating 100% of all test cases yield the highest ROI?*
+  <details>
+  <summary>🔍 Click to Reveal Answer</summary>
+  
+  **Answer:** No! 100% automation is economically infeasible; complex edge cases and usability tests should remain manual.
+  </details>
+
+---
 
 ### Day 18 — 2026-12-08: Managing Automation Technical Debt
 - **Priority:** 🟢 Priority 3 (Foundational)

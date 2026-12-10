@@ -4,12 +4,28 @@
 
 | Current Streak | Status | Target Exam |
 | :---: | :---: | :---: |
-| 🔥 **Day 19** | 🟢 Active | ISTQB CTAL-TAE |
+| 🔥 **Day 20** | 🟢 Active | ISTQB CTAL-TAE |
 
 ---
 
 ## 📖 Daily Study History
 
+
+### Day 20 — 2026-12-10: Mutation Testing & Fault Injection
+- **Priority:** 🔴 Priority 1 (High Weight)
+- **Syllabus Chapter:** Chapter 7: Verifying the TAS
+- **Deep-Dive Notes:** [Mutation Testing & Fault Injection](docs/priority-1-high-weight/04-chapter7-verifying-the-tas.md)
+- **Daily Key Takeaway:**
+  > Mutation testing injects deliberate bugs ('mutants') into SUT code. If the test suite fails, the mutant is 'killed' (good!). If the test suite passes, the mutant 'survives' (reveals missing test assertions).
+- **❓ Exam Question of the Day:**
+  > *What does a survived mutant indicate in mutation testing?*
+  <details>
+  <summary>🔍 Click to Reveal Answer</summary>
+  
+  **Answer:** It reveals a deficiency or missing assertion in the test suite—the deliberate bug went unnoticed!
+  </details>
+
+---
 
 ### Day 19 — 2026-12-09: Realistic Goals & The Pesticide Paradox
 - **Priority:** 🟢 Priority 3 (Foundational)

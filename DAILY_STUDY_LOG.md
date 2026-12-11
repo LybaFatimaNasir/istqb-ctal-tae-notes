@@ -4,12 +4,28 @@
 
 | Current Streak | Status | Target Exam |
 | :---: | :---: | :---: |
-| 🔥 **Day 20** | 🟢 Active | ISTQB CTAL-TAE |
+| 🔥 **Day 21** | 🟢 Active | ISTQB CTAL-TAE |
 
 ---
 
 ## 📖 Daily Study History
 
+
+### Day 21 — 2026-12-11: The 4 Layers of gTAA & Layer Boundaries
+- **Priority:** 🔴 Priority 1 (High Weight)
+- **Syllabus Chapter:** Chapter 3: Generic Architecture (gTAA)
+- **Deep-Dive Notes:** [The 4 Layers of gTAA & Layer Boundaries](docs/priority-1-high-weight/01-chapter3-gTAA-architecture.md)
+- **Daily Key Takeaway:**
+  > The gTAA divides automation into 4 layers: Generation (test design/models), Definition (business test cases & data), Execution (runner & logging), and Adaptation (protocols, drivers, Selenium/HTTP adapters). Layer 4 absorbs all technical and locator changes!
+- **❓ Exam Question of the Day:**
+  > *If an application UI changes from Angular to React, which layer of the gTAA must be modified?*
+  <details>
+  <summary>🔍 Click to Reveal Answer</summary>
+  
+  **Answer:** Layer 4 (Test Adaptation Layer) only. High-level test definitions in Layer 2 remain untouched.
+  </details>
+
+---
 
 ### Day 20 — 2026-12-10: Mutation Testing & Fault Injection
 - **Priority:** 🔴 Priority 1 (High Weight)
